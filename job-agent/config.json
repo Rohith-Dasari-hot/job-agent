@@ -1,0 +1,11 @@
+{
+  "include": ["software", "developer", "sde", "swe", "programmer", "full stack", "fullstack", "full-stack", "backend", "back end", "back-end", "frontend", "front end", "front-end", "web", "mobile", "android", "ios", "devops", "sre", "site reliability", "cloud", "platform engineer", "data analyst", "data engineer", "data scientist", "machine learning", "ml engineer", "ai engineer", "qa", "sdet", "test engineer", "security analyst", "security engineer", "cybersecurity", "soc analyst", "software analyst", "systems analyst", "application engineer"],
+  "exclude": ["senior", "sr", "staff", "principal", "lead", "manager", "director", "head", "architect", "vp", "ii", "iii", "iv", "sales", "marketing", "recruiter"],
+  "max_experience_years": 2,
+  "max_age_hours": 48,
+  "india_locations": ["india", "hyderabad", "bengaluru", "bangalore", "pune", "chennai", "mumbai", "gurgaon", "gurugram", "noida", "delhi", "kolkata", "ahmedabad", "visakhapatnam"],
+  "remote_ok_regions": ["india", "worldwide", "anywhere", "global", "apac", "asia"],
+  "greenhouse": ["groww"],
+  "lever": ["meesho", "cred"],
+  "ashby": []
+}
